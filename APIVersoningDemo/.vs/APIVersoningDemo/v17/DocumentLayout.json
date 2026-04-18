@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADBFFE5F-E92E-40E9-98E3-C3D29ED6822E}|APIVersoningDemo.csproj|d:\\youtube channel examples\\github-repos\\dotnet-core\\api-versoning\\apiversoningdemo\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADBFFE5F-E92E-40E9-98E3-C3D29ED6822E}|APIVersoningDemo.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADBFFE5F-E92E-40E9-98E3-C3D29ED6822E}|APIVersoningDemo.csproj|d:\\youtube channel examples\\github-repos\\dotnet-core\\api-versoning\\apiversoningdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADBFFE5F-E92E-40E9-98E3-C3D29ED6822E}|APIVersoningDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADBFFE5F-E92E-40E9-98E3-C3D29ED6822E}|APIVersoningDemo.csproj|d:\\youtube channel examples\\github-repos\\dotnet-core\\api-versoning\\apiversoningdemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADBFFE5F-E92E-40E9-98E3-C3D29ED6822E}|APIVersoningDemo.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:37:25.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:34:16.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Youtube Channel Examples\\GITHUB-REPOS\\DotNet-Core\\API-Versoning\\APIVersoningDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABQAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:27:45.223Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

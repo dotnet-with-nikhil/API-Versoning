@@ -1,0 +1,6 @@
+@APIVersoningDemo_HostAddress = http://localhost:5171
+
+GET {{APIVersoningDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
